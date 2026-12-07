@@ -3,8 +3,9 @@
 Implementasi dan evaluasi komparatif tiga algoritma dasar *supervised learning* berdasarkan buku *Machine Learning* (Tom M. Mitchell, 1997) pada **Mushroom Classification Dataset**.
 
 ## 1. Informasi Mahasiswa
-* **Nama:** [Nama Lengkap Kamu]
-* **NIM:** [NIM Kamu]
+* **Nama:**
+  - Lutfian Fallah - 2515520100
+  - Nabhan Alwi Ar-Rifqi - 251552010012
 * **Mata Kuliah:** Machine Learning (UTS)
 
 ## 2. Dataset & Paper Rujukan
