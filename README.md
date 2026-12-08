@@ -4,7 +4,7 @@ Implementasi dan evaluasi komparatif tiga algoritma dasar *supervised learning* 
 
 ## 1. Informasi Mahasiswa
 * **Nama:**
-  - Lutfian Fallah - 2515520100
+  - Lutfian Fallah - 251552010027
   - Nabhan Alwi Ar-Rifqi - 251552010012
 * **Mata Kuliah:** Machine Learning (UTS)
 
